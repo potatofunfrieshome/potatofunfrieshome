@@ -1,0 +1,329 @@
+DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Potato Experience | Potato Fun Fries Home</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #d4a373;
+            --dark: #1a1a1a;
+            --cream: #fefae0;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Poppins', sans-serif; background: var(--dark); color: white; scroll-behavior: smooth; }
+
+        /* Fullscreen Video/Image Hero */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(to bottom, rgba(0,0,0,0.3), var(--dark)), 
+                        url"https://ibb.co.com/W4VFNvXY"><img src="https://i.ibb.co.com/39RW5mbL/20251123-023138-0000.png" alt="20251123-023138-0000" border="0"></a>'); /* Foto suasana cafe malam hari */
+            background-size: cover; background-position: center;
+            display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;
+        }
+
+        .hero img { width: 180px; animation: float 3s ease-in-out infinite; }
+        @keyframes float { 
+            0%, 100% { transform: translateY(0); } 
+            50% { transform: translateY(-20px); } 
+        }
+
+        /* Story Section */
+        .story-section { padding: 100px 10%; display: flex; align-items: center; gap: 50px; flex-wrap: wrap; }
+        .story-text { flex: 1; min-width: 300px; }
+        .story-text h2 { font-family: 'Playfair Display', serif; font-size: 3rem; color: var(--gold); margin-bottom: 20px; }
+        .story-img { flex: 1; min-width: 300px; border: 1px solid var(--gold); padding: 10px; }
+        .story-img img { width: 100%; filter: grayscale(50%) contrast(1.2); }
+
+        /* The Secret Ingredient (Highlight Kentang Lu) */
+        .secret-section { background: #222; padding: 80px 10%; text-align: center; }
+        .secret-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; margin-top: 50px; }
+        .secret-card h3 { color: var(--gold); margin-bottom: 15px; }
+        .secret-card p { font-size: 0.9rem; opacity: 0.7; }
+
+        /* Interactive Gallery */
+        .moment-gallery { display: grid; grid-template-columns: repeat(4, 1fr); height: 400px; }
+        .moment-gallery div { background-size: cover; background-position: center; filter: grayscale(100%); transition: 0.5s; cursor: pointer; }
+        .moment-gallery div:hover { filter: grayscale(0%); transform: scale(1.1); z-index: 2; }
+
+        /* Floating Order Button */
+        .floating-btn {
+            position: fixed; bottom: 30px; right: 30px; 
+            background: var(--gold); color: var(--dark); 
+            padding: 15px 25px; border-radius: 50px; font-weight: bold;
+            text-decoration: none; box-shadow: 0 10px 20px rgba(0,0,0,0.5); z-index: 999;
+        }
+
+        @media (max-width: 768px) {
+            .moment-gallery { grid-template-columns: repeat(2, 1fr); }
+            .story-text h2 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <img src="https://i.ibb.co.com/39RW5mbL/20251123-023138-0000.png" alt="20251123-023138-0000" border="0"></a>
+        <p style="letter-spacing: 5px; margin-top: 20px;">ESTABLISHED 2025</p>
+        <h1 style="font-family: 'Playfair Display', serif; font-size: 4rem;">Potato Fun Fries Home</h1>
+        <p style="max-width: 600px; opacity: 0.8; margin-top: 15px;">Tempat bertemu dengan lekukan renyah kentang terbaik di kota ini.</p>
+    </section>
+
+    <section class="story-section">
+        <div class="story-text">
+            <h2>Bukan Sekadar Camilan</h2>
+            <p> kami menyediakan kriuknya potato buat nemenin hari kalian entah itu buat me time, buat ngumpul sama keluarga & hangout teman karena setiap gigitan punya cerita. Kentang kriting kami diproses dengan teknik *triple-cooked* untuk memastikan bagian luar yang ekstra krispi namun tetap lembut di dalam.</p>
+<div class="music-container" id="musicPlayer">
+    <<script>
+    // Trik: Musik mulai pas user pertama kali klik apa aja di layar
+    document.body.addEventListener('click', function() {
+        var player = document.getElementById('musicPlayerContent');
+        // Kita kirim perintah play ke iframe youtube
+        player.src += "&autoplay=1";
+    }, { once: true }); // Cuma jalan sekali pas klik pertama
+
+    function toggleMusic() {
+        const player = document.getElementById('musicPlayer');
+        player.classList.toggle('active');
+        const btn = document.querySelector('.music-toggle');
+        btn.innerHTML = player.classList.contains('active') ? '✖' : '🎵';
+    }
+</script>
+<script>
+    // Trik: Musik mulai pas user pertama kali klik apa aja di layar
+    document.body.addEventListener('click', function() {
+        var player = document.getElementById('musicPlayerContent');
+        // Kita kirim perintah play ke iframe youtube
+        player.src += "&autoplay=1";
+    }, { once: true }); // Cuma jalan sekali pas klik pertama
+
+    function toggleMusic() {
+        const player = document.getElementById('musicPlayer');
+        player.classList.toggle('active');
+        const btn = document.querySelector('.music-toggle');
+        btn.innerHTML = player.classList.contains('active') ? '✖' : '🎵';
+    <!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe BBIM | The Potato Experience</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root { --gold: #d4a373; --dark: #0d0d0d; }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Poppins', sans-serif; background: var(--dark); color: white; overflow-x: hidden; }
+
+        /* FITUR 1: WELCOME OVERLAY */
+        #welcome-screen {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: var(--dark); z-index: 9999; display: flex;
+            flex-direction: column; justify-content: center; align-items: center;
+            transition: 1s ease-in-out;
+        }
+        #welcome-screen.hidden { transform: translateY(-100%); opacity: 0; visibility: hidden; }
+        .enter-btn {
+            margin-top: 20px; padding: 15px 30px; border: 2px solid var(--gold);
+            color: var(--gold); background: transparent; cursor: pointer;
+            font-weight: bold; letter-spacing: 2px; transition: 0.3s;
+        }
+        .enter-btn:hover { background: var(--gold); color: var(--dark); }
+
+        /* HERO & ANIMATION */
+        .reveal { opacity: 0; transform: translateY(30px); transition: 1s all ease; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+
+        .hero {
+            height: 100vh; background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+            url('https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=1000');
+            background-size: cover; background-position: center;
+            display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;
+        }
+        .hero img { width: 200px; margin-bottom: 20px; }
+
+        /* MENU SECTION */
+        .menu-preview { padding: 80px 10%; text-align: center; }
+        .potato-card { 
+            background: #1a1a1a; padding: 20px; border-radius: 20px; 
+            margin-top: 30px; border: 1px solid #333;
+        }
+        .potato-card img { width: 100%; border-radius: 15px; margin-bottom: 20px; }
+
+        /* MUSIC TOGGLE */
+        .music-toggle {
+            position: fixed; bottom: 25px; right: 25px; background: var(--gold);
+            color: var(--dark); width: 50px; height: 50px; border-radius: 50%;
+            display: flex; justify-content: center; align-items: center; cursor: pointer; z-index: 1001;
+        }
+        #music-player { position: fixed; bottom: 85px; right: 25px; transform: scale(0); transition: 0.3s; transform-origin: bottom right; }
+        #music-player.active { transform: scale(1); }
+
+    </style>
+</head>
+<body>
+
+    <div id="welcome-screen">
+        <img src="1000339141.png" width="150" alt="Logo">
+        <button class="enter-btn" onclick="startExperience()">ENTER EXPERIENCE</button>
+    </div>
+
+    <section class="hero">
+        <img src="1000339141.png" alt="Logo">
+        <h1 style="font-family: 'Playfair Display'; font-size: 3rem;">Potato fun fries home</h1>
+        <p>Crunchy. Salty. Perfect.</p>
+    </section>
+
+    <section class="menu-preview reveal">
+        <h2 style="font-family: 'Playfair Display'; color: var(--gold); font-size: 2.5rem;">The Signature</h2>
+        <div class="potato-card">
+            <img src="1000409476.png" alt="Potato">
+            <h3>Potato Fun Fries Home</h3>
+            <p style="opacity: 0.7; margin: 10px 0;">Resep turun temurun dengan sensasi kriting yang nggak bakal lu temuin di tempat lain.</p>
+            <span style="color: var(--gold); font-weight: bold; font-size: 1.5rem;">IDR 25.000</span>
+        </div>
+    </section>
+
+    <div class="music-toggle" onclick="toggleMusic()">🎵</div>
+    <div id="music-player">
+        <iframe id="audio-content" width="300" height="80" src="https://www.youtube.com/embed/jfKfPfyJRdk?enablejsapi=1" frameborder="0"></iframe>
+    </div>
+
+    <script>
+        // Fitur Start Experience & Autoplay
+        function startExperience() {
+            document.getElementById('welcome-screen').classList.add('hidden');
+            // Trigger musik (Hanya jalan jika pakai link YouTube Embed dengan API)
+            const iframe = document.getElementById('audio-content');
+            iframe.src += "&autoplay=1";
+        }
+
+        // Fitur Scroll Reveal
+        window.addEventListener('scroll', () => {
+            const reveals = document.querySelectorAll('.reveal');
+            reveals.forEach(r => {
+                const windowHeight = window.innerHeight;
+                const revealTop = r.getBoundingClientRect().top;
+                if(revealTop < windowHeight - 150) r.classList.add('active');
+            });
+        });
+
+        function toggleMusic() {
+            document.getElementById('music-player').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Potato Fun Fries Home | The Potato Experience</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root { --gold: #d4a373; --dark: #0d0d0d; }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Poppins', sans-serif; background: var(--dark); color: white; overflow-x: hidden; }
+
+        /* FITUR 1: WELCOME OVERLAY */
+        #welcome-screen {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: var(--dark); z-index: 9999; display: flex;
+            flex-direction: column; justify-content: center; align-items: center;
+            transition: 1s ease-in-out;
+        }
+        #welcome-screen.hidden { transform: translateY(-100%); opacity: 0; visibility: hidden; }
+        .enter-btn {
+            margin-top: 20px; padding: 15px 30px; border: 2px solid var(--gold);
+            color: var(--gold); background: transparent; cursor: pointer;
+            font-weight: bold; letter-spacing: 2px; transition: 0.3s;
+        }
+        .enter-btn:hover { background: var(--gold); color: var(--dark); }
+
+        /* HERO & ANIMATION */
+        .reveal { opacity: 0; transform: translateY(30px); transition: 1s all ease; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+
+        .hero {
+            height: 100vh; background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+            url('https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=1000');
+            background-size: cover; background-position: center;
+            display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;
+        }
+        .hero img { width: 200px; margin-bottom: 20px; }
+
+        /* MENU SECTION */
+        .menu-preview { padding: 80px 10%; text-align: center; }
+        .potato-card { 
+            background: #1a1a1a; padding: 20px; border-radius: 20px; 
+            margin-top: 30px; border: 1px solid #333;
+        }
+        .potato-card img { width: 100%; border-radius: 15px; margin-bottom: 20px; }
+
+        /* MUSIC TOGGLE */
+        .music-toggle {
+            position: fixed; bottom: 25px; right: 25px; background: var(--gold);
+            color: var(--dark); width: 50px; height: 50px; border-radius: 50%;
+            display: flex; justify-content: center; align-items: center; cursor: pointer; z-index: 1001;
+        }
+        #music-player { position: fixed; bottom: 85px; right: 25px; transform: scale(0); transition: 0.3s; transform-origin: bottom right; }
+        #music-player.active { transform: scale(1); }
+
+    </style>
+</head>
+<body>
+
+    <div id="welcome-screen">
+        <img src="1000339141.png" width="150" alt="Logo">
+        <button class="enter-btn" onclick="startExperience()">ENTER EXPERIENCE</button>
+    </div>
+
+    <section class="hero">
+        <img src="https://i.ibb.co.com/vvL15mF3/PFF-Keju.jpg" alt="PFF-Keju" border="0"></a ><img src="https://i.ibb.co.com/NgYxPSHM/7.jpg" alt="7" border="0"></a>
+        <h1 style="font-family: 'Playfair Display'; font-size: 3rem;">Potato Fun Fries Home</h1>
+        <p>Crunchy. healthy. Perfect.</p>
+    </section>
+
+    <section class="menu-preview reveal">
+        <h2 style="font-family: 'Playfair Display'; color: var(--gold); font-size: 2.5rem;">The Signature</h2>
+        <div class="potato-card">
+            <img src="1000409476.png" alt="Potato">
+            <h3>Potato Fun Fries Home</h3>
+            <p style="opacity: 0.7; margin: 10px 0;">Resep turun temurun dengan sensasi kriting yang nggak bakal lu temuin di tempat lain.</p>
+            <span style="color: var(--gold); font-weight: bold; font-size: 1.5rem;">IDR 15.000-25.000</span>
+        </div>
+    </section>
+
+    <div class="music-toggle" onclick="toggleMusic()">🎵</div>
+    <div id="music-player">
+        <iframe id="audio-content" width="300" height="80" src="https://www.youtube.com/embed/jfKfPfyJRdk?enablejsapi=1" frameborder="0"></iframe>
+    </div>
+
+    <script>
+        // Fitur Start Experience & Autoplay
+        function startExperience() {
+            document.getElementById('welcome-screen').classList.add('hidden');
+            // Trigger musik (Hanya jalan jika pakai link YouTube Embed dengan API)
+            const iframe = document.getElementById('audio-content');
+            iframe.src += "&autoplay=1";
+        }
+
+        // Fitur Scroll Reveal
+        window.addEventListener('scroll', () => {
+            const reveals = document.querySelectorAll('.reveal');
+            reveals.forEach(r => {
+                const windowHeight = window.innerHeight;
+                const revealTop = r.getBoundingClientRect().top;
+                if(revealTop < windowHeight - 150) r.classList.add('active');
+            });
+        });
+
+        function toggleMusic() {
+            document.getElementById('music-player').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
